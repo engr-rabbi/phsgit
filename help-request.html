@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>সহায়তার আবেদন — পিংনা হিতৈষী সংঘ</title>
+  <meta name="description" content="খাদ্য, চিকিৎসা, শিক্ষা, শীতবস্ত্র বা ভ্যান গাড়ির জন্য পিংনা হিতৈষী সংঘের কাছে সহায়তার আবেদন করুন।">
+  <link rel="canonical" href=""><meta property="og:type" content="website"><meta property="og:title" content=""><meta property="og:description" content=""><meta property="og:url" content=""><meta property="og:image" content=""><meta property="og:locale" content="bn_BD">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="help-request">
+  <a class="skip-link" href="#main-content">মূল বিষয়বস্তুতে যান</a>
+  <div id="site-header"></div>
+
+  <main id="main-content">
+    <div class="page-banner">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="ব্রেডক্রাম্ব"><a href="index.html">হোম</a><span>/</span><span>সহায়তার আবেদন</span></nav>
+        <h1>সহায়তার জন্য আবেদন করুন</h1>
+      </div>
+    </div>
+
+    <section>
+      <div class="container" style="max-width:720px;">
+        <div class="alert alert-info">
+          <i class="fa-solid fa-lock" aria-hidden="true"></i>
+          <span>আপনার দেওয়া সব তথ্য গোপনীয় রাখা হয় এবং শুধুমাত্র যাচাইয়ের জন্য আমাদের টিম ব্যবহার করবে।</span>
+        </div>
+
+        <div id="helpSuccess" hidden></div>
+
+        <form id="helpForm" class="form-card">
+          <h3>ব্যক্তিগত তথ্য</h3>
+          <div class="form-grid cols-2">
+            <div class="field">
+              <label for="hrName">আবেদনকারীর নাম <span class="required">*</span></label>
+              <input class="input" type="text" id="hrName" required>
+            </div>
+            <div class="field">
+              <label for="hrPhone">মোবাইল নম্বর <span class="required">*</span></label>
+              <input class="input" type="tel" id="hrPhone" placeholder="01XXXXXXXXX" required>
+            </div>
+          </div>
+
+          <h3 style="margin-top:1.5rem;">ঠিকানা</h3>
+          <div class="form-grid cols-2">
+            <div class="field">
+              <label for="hrVillage">গ্রাম <span class="required">*</span></label>
+              <input class="input" type="text" id="hrVillage" required>
+            </div>
+            <div class="field">
+              <label for="hrUnion">ইউনিয়ন <span class="required">*</span></label>
+              <input class="input" type="text" id="hrUnion" value="পিংনা" required>
+            </div>
+            <div class="field">
+              <label for="hrUpazila">উপজেলা <span class="required">*</span></label>
+              <input class="input" type="text" id="hrUpazila" value="সরিষাবাড়ী" required>
+            </div>
+            <div class="field">
+              <label for="hrDistrict">জেলা <span class="required">*</span></label>
+              <input class="input" type="text" id="hrDistrict" value="জামালপুর" required>
+            </div>
+          </div>
+
+          <h3 style="margin-top:1.5rem;">পারিবারিক তথ্য</h3>
+          <div class="form-grid cols-2">
+            <div class="field">
+              <label for="hrFamilyMembers">পরিবারের সদস্য সংখ্যা</label>
+              <input class="input" type="number" id="hrFamilyMembers" min="1">
+            </div>
+            <div class="field">
+              <label for="hrMonthlyIncome">মাসিক আয় (টাকা)</label>
+              <input class="input" type="number" id="hrMonthlyIncome" min="0">
+            </div>
+          </div>
+
+          <h3 style="margin-top:1.5rem;">সহায়তার বিবরণ</h3>
+          <div class="field">
+            <label for="hrAssistanceType">সহায়তার ধরন <span class="required">*</span></label>
+            <select class="select" id="hrAssistanceType" required></select>
+          </div>
+          <div class="field" style="margin-top:1rem;">
+            <label for="hrDescription">বিস্তারিত বিবরণ <span class="required">*</span></label>
+            <textarea class="textarea" id="hrDescription" rows="4" required placeholder="আপনার সমস্যা ও প্রয়োজনীয়তা সম্পর্কে বিস্তারিত লিখুন"></textarea>
+          </div>
+
+          <div class="field" style="margin-top:1rem;">
+            <label for="hrAttachment">প্রাসঙ্গিক ছবি/ডকুমেন্ট (ঐচ্ছিক)</label>
+            <div class="file-drop" id="hrFileDrop">
+              <i class="fa-solid fa-cloud-arrow-up" aria-hidden="true"></i>
+              <span>ফাইল যুক্ত করতে এখানে ক্লিক করুন (JPG, PNG, PDF — সর্বোচ্চ ৫ MB)</span>
+            </div>
+            <input type="file" id="hrAttachment" accept="image/jpeg,image/png,image/webp,image/gif,application/pdf" class="sr-only">
+            <div class="file-preview" id="hrFilePreview"></div>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block" id="helpSubmit" style="margin-top:1.5rem;">
+            <span class="btn-label">আবেদন জমা দিন</span>
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/help-request.js"></script>
+</body>
+</html>

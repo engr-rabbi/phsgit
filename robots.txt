@@ -1,0 +1,9 @@
+# পিংনা হিতৈষী সংঘ — robots.txt
+# Replace SITE_URL below with your actual GitHub Pages URL after deployment,
+# e.g. https://yourusername.github.io/pingna-hitaishi-sangha
+
+User-agent: *
+Allow: /
+Disallow: /admin/
+
+Sitemap: https://engr-rabbi.github.io/phsgit/sitemap.xml

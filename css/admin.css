@@ -1,0 +1,118 @@
+/* =========================================================================
+   admin.css — styles specific to admin/login.html and admin/dashboard.html
+   Loaded in addition to style.css + responsive.css.
+   ========================================================================= */
+
+body.admin-body { background: var(--color-snow-100); }
+
+/* ---------- Login screen ---------- */
+.admin-login-wrap {
+  min-height: 100vh; display: flex; align-items: center; justify-content: center;
+  padding: var(--space-5);
+  background: linear-gradient(160deg, var(--color-paddy-800, var(--color-paddy-700)), var(--color-river-700));
+}
+.admin-login-card {
+  width: 100%; max-width: 420px; background: #fff; border-radius: var(--radius-lg);
+  padding: var(--space-7) var(--space-6); box-shadow: var(--shadow-lg);
+}
+.admin-login-brand { display: flex; flex-direction: column; align-items: center; text-align: center; margin-bottom: var(--space-6); gap: 0.4rem; }
+.admin-login-brand .brand-mark { width: 56px; height: 56px; font-size: 1.4rem; margin-bottom: 0.4rem; }
+
+/* ---------- Sidebar shell ---------- */
+.admin-shell { min-height: 100vh; }
+.admin-topbar {
+  height: 64px; background: #fff; border-bottom: 1px solid var(--color-line);
+  display: flex; align-items: center; justify-content: space-between; padding: 0 var(--space-5);
+  position: sticky; top: 0; z-index: 50;
+}
+.admin-sidebar {
+  background: var(--color-paddy-900); color: rgba(255,255,255,0.85);
+  padding: var(--space-5) var(--space-3);
+  display: none;
+}
+.admin-sidebar.open { display: block; }
+.admin-sidebar-nav { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.25rem; }
+.admin-sidebar-nav button, .admin-sidebar-nav a {
+  width: 100%; text-align: left; display: flex; align-items: center; gap: 0.7rem;
+  padding: 0.7rem 0.8rem; border-radius: var(--radius-sm); border: none; background: transparent;
+  color: rgba(255,255,255,0.75); font-size: var(--fs-sm); font-weight: 500; cursor: pointer;
+}
+.admin-sidebar-nav button:hover, .admin-sidebar-nav a:hover { background: rgba(255,255,255,0.08); color: #fff; }
+.admin-sidebar-nav button.active { background: var(--color-paddy-600); color: #fff; }
+.admin-sidebar-nav i { width: 18px; text-align: center; }
+
+.admin-main { padding: var(--space-5); }
+
+/* ---------- Stat tiles ---------- */
+.admin-stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--space-4); margin-bottom: var(--space-6); }
+.admin-stat-tile {
+  background: #fff; border: 1px solid var(--color-line); border-radius: var(--radius-md);
+  padding: var(--space-4); display: flex; flex-direction: column; gap: 0.3rem;
+}
+.admin-stat-tile .icon {
+  width: 38px; height: 38px; border-radius: var(--radius-sm); display: flex; align-items: center;
+  justify-content: center; background: var(--color-paddy-50); color: var(--color-paddy-600); margin-bottom: 0.4rem;
+}
+.admin-stat-tile .value { font-family: var(--font-display); font-size: var(--fs-xl); font-weight: 700; color: var(--color-ink-900); }
+.admin-stat-tile .label { font-size: var(--fs-xs); color: var(--color-ink-500); }
+
+/* ---------- Panels ---------- */
+.admin-panel { background: #fff; border: 1px solid var(--color-line); border-radius: var(--radius-md); margin-bottom: var(--space-5); display: none; }
+.admin-panel.active { display: block; }
+.admin-panel-head {
+  display: flex; align-items: center; justify-content: space-between; gap: var(--space-3);
+  padding: var(--space-4) var(--space-5); border-bottom: 1px solid var(--color-line); flex-wrap: wrap;
+}
+.admin-panel-body { padding: var(--space-5); }
+
+.filter-bar { display: flex; flex-wrap: wrap; gap: var(--space-3); align-items: center; padding: var(--space-4) var(--space-5); border-bottom: 1px solid var(--color-line); }
+.filter-bar .input, .filter-bar .select { width: auto; min-width: 160px; }
+.filter-bar .search-input { flex: 1; min-width: 200px; }
+
+/* ---------- Data table ---------- */
+.table-wrap { overflow-x: auto; }
+.data-table { width: 100%; border-collapse: collapse; font-size: var(--fs-sm); min-width: 640px; }
+.data-table th {
+  text-align: left; padding: 0.8rem 1rem; background: var(--color-snow-100); color: var(--color-ink-500);
+  font-weight: 600; font-size: var(--fs-xs); text-transform: uppercase; letter-spacing: 0.03em;
+  border-bottom: 1px solid var(--color-line); white-space: nowrap;
+}
+.data-table td { padding: 0.85rem 1rem; border-bottom: 1px solid var(--color-line); vertical-align: middle; color: var(--color-ink-700); }
+.data-table tr:last-child td { border-bottom: none; }
+.data-table tr:hover td { background: var(--color-snow-50); }
+.row-actions { display: flex; gap: 0.4rem; }
+
+/* Mobile card view of table rows */
+.data-cards { display: flex; flex-direction: column; gap: var(--space-3); }
+.data-card { border: 1px solid var(--color-line); border-radius: var(--radius-md); padding: var(--space-4); }
+.data-card-row { display: flex; justify-content: space-between; gap: var(--space-3); padding: 0.35rem 0; font-size: var(--fs-sm); border-bottom: 1px dashed var(--color-line); }
+.data-card-row:last-of-type { border-bottom: none; }
+.data-card-row .k { color: var(--color-ink-500); }
+.data-card-row .v { text-align: right; font-weight: 500; color: var(--color-ink-900); }
+.data-card-actions { display: flex; gap: 0.5rem; margin-top: var(--space-3); }
+
+@media (min-width: 860px) {
+  .data-cards { display: none; }
+  .admin-sidebar { display: block; }
+}
+@media (max-width: 859px) {
+  .table-wrap { display: none; }
+}
+
+@media (min-width: 900px) {
+  .admin-main { padding: var(--space-6); }
+  .admin-stats { grid-template-columns: repeat(4, 1fr); }
+}
+
+.icon-btn {
+  width: 34px; height: 34px; border-radius: var(--radius-sm); border: 1px solid var(--color-line-strong);
+  background: #fff; color: var(--color-ink-700); cursor: pointer; display: inline-flex;
+  align-items: center; justify-content: center;
+}
+.icon-btn:hover { border-color: var(--color-paddy-600); color: var(--color-paddy-600); }
+.icon-btn.danger:hover { border-color: var(--color-danger); color: var(--color-danger); }
+
+.status-select { border: none; background: transparent; font-weight: 600; font-size: var(--fs-xs); cursor: pointer; padding: 0.2rem; }
+
+.modal.modal-lg { max-width: 640px; }
+.modal-body-scroll { max-height: 60vh; overflow-y: auto; padding-right: 0.25rem; }

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>অ্যাডমিন লগইন — পিংনা হিতৈষী সংঘ</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body class="admin-body">
+  <div class="admin-login-wrap">
+    <div class="admin-login-card">
+      <div class="admin-login-brand">
+        <span class="brand-mark" aria-hidden="true">প</span>
+        <h1 style="font-size:var(--fs-lg);margin:0;">পিংনা হিতৈষী সংঘ</h1>
+        <span style="font-size:var(--fs-xs);color:var(--color-ink-500);">অ্যাডমিন প্যানেল</span>
+      </div>
+
+      <form id="adminLoginForm">
+        <div class="field">
+          <label for="adminEmail">ইমেইল</label>
+          <input class="input" type="email" id="adminEmail" required autocomplete="username">
+        </div>
+        <div class="field" style="margin-top:1rem;">
+          <label for="adminPassword">পাসওয়ার্ড</label>
+          <input class="input" type="password" id="adminPassword" required autocomplete="current-password">
+        </div>
+        <button type="submit" class="btn btn-primary btn-block" id="adminLoginSubmit" style="margin-top:1.5rem;">
+          <span class="btn-label">লগইন করুন</span>
+        </button>
+      </form>
+
+      <p style="text-align:center;margin-top:1.5rem;margin-bottom:0;"><a href="../index.html"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> ওয়েবসাইটে ফিরে যান</a></p>
+    </div>
+  </div>
+
+  <div class="toast-region" id="toastRegion" aria-live="polite"></div>
+
+  <script src="../js/config.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/common.js"></script>
+  <script src="../js/admin-auth.js"></script>
+</body>
+</html>

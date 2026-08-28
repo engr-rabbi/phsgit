@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>অনুদান দিন — পিংনা হিতৈষী সংঘ</title>
+  <meta name="description" content="বিকাশ, নগদ, রকেট অথবা ব্যাংক ট্রান্সফারের মাধ্যমে পিংনা হিতৈষী সংঘকে অনুদান দিন এবং সুবিধাবঞ্চিত মানুষের পাশে দাঁড়ান।">
+  <link rel="canonical" href=""><meta property="og:type" content="website"><meta property="og:title" content=""><meta property="og:description" content=""><meta property="og:url" content=""><meta property="og:image" content=""><meta property="og:locale" content="bn_BD">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="donate">
+  <a class="skip-link" href="#main-content">মূল বিষয়বস্তুতে যান</a>
+  <div id="site-header"></div>
+
+  <main id="main-content">
+    <div class="page-banner">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="ব্রেডক্রাম্ব"><a href="index.html">হোম</a><span>/</span><span>অনুদান দিন</span></nav>
+        <h1>অনুদান দিন</h1>
+      </div>
+    </div>
+
+    <section>
+      <div class="container" style="max-width:720px;">
+        <div class="alert alert-info">
+          <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+          <span>এই মুহূর্তে আমরা <strong>ম্যানুয়াল পেমেন্ট যাচাই</strong> পদ্ধতি ব্যবহার করি। পেমেন্ট পদ্ধতি নির্বাচন করলে নিচে পাঠানোর নির্দেশনা দেখতে পাবেন। পাঠানোর পর ট্রানজেকশন আইডি দিয়ে ফর্মটি জমা দিন — আমাদের টিম যাচাই করে নিশ্চিত করবে।</span>
+        </div>
+
+        <div id="donateSuccess" hidden></div>
+
+        <form id="donateForm" class="form-card">
+          <div class="form-grid cols-2">
+            <div class="field">
+              <label for="donorName">আপনার নাম <span class="required">*</span></label>
+              <input class="input" type="text" id="donorName" required>
+            </div>
+            <div class="field">
+              <label for="donationAmount">অনুদানের পরিমাণ (টাকা) <span class="required">*</span></label>
+              <input class="input" type="number" id="donationAmount" min="1" step="1" required>
+            </div>
+            <div class="field">
+              <label for="donorEmail">ইমেইল</label>
+              <input class="input" type="email" id="donorEmail">
+            </div>
+            <div class="field">
+              <label for="donorPhone">মোবাইল নম্বর</label>
+              <input class="input" type="tel" id="donorPhone" placeholder="01XXXXXXXXX">
+            </div>
+          </div>
+
+          <div class="field" style="margin-top:1rem;">
+            <label for="donationProject">প্রকল্প নির্বাচন করুন</label>
+            <select class="select" id="donationProject"><option value="">লোড হচ্ছে...</option></select>
+          </div>
+
+          <div class="field" style="margin-top:1rem;">
+            <label>পেমেন্ট মাধ্যম <span class="required">*</span></label>
+            <div class="radio-group">
+              <label class="radio-pill"><input type="radio" name="paymentMethod" value="bKash" required> বিকাশ</label>
+              <label class="radio-pill"><input type="radio" name="paymentMethod" value="Nagad"> নগদ</label>
+              <label class="radio-pill"><input type="radio" name="paymentMethod" value="Rocket"> রকেট</label>
+              <label class="radio-pill"><input type="radio" name="paymentMethod" value="Bank Transfer"> ব্যাংক ট্রান্সফার</label>
+              <label class="radio-pill"><input type="radio" name="paymentMethod" value="Other"> অন্যান্য</label>
+            </div>
+          </div>
+
+          <div id="paymentInstructions"></div>
+
+          <div class="field" style="margin-top:1rem;">
+            <label for="transactionId">ট্রানজেকশন আইডি</label>
+            <input class="input" type="text" id="transactionId" placeholder="পেমেন্ট সম্পন্ন হওয়ার পর প্রাপ্ত ট্রানজেকশন আইডি">
+          </div>
+
+          <div class="field" style="margin-top:1rem;">
+            <label for="donorMessage">বার্তা (ঐচ্ছিক)</label>
+            <textarea class="textarea" id="donorMessage" rows="3"></textarea>
+          </div>
+
+          <label class="checkbox-row" style="margin-top:1rem;">
+            <input type="checkbox" id="anonymousDonation">
+            <span>আমি নাম প্রকাশ না করে অনুদান দিতে চাই</span>
+          </label>
+
+          <label class="checkbox-row" style="margin-top:.6rem;">
+            <input type="checkbox" id="termsCheck" required>
+            <span>আমি <a href="terms.html" target="_blank">শর্তাবলী</a> ও <a href="privacy-policy.html" target="_blank">গোপনীয়তা নীতি</a> সম্মত আছি <span class="required">*</span></span>
+          </label>
+
+          <button type="submit" class="btn btn-primary btn-block" id="donateSubmit" style="margin-top:1.5rem;">
+            <span class="btn-label">অনুদান জমা দিন</span>
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/donate.js"></script>
+</body>
+</html>

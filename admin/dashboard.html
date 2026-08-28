@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>অ্যাডমিন ড্যাশবোর্ড — পিংনা হিতৈষী সংঘ</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body class="admin-body">
+  <div class="admin-shell admin-with-sidebar">
+    <aside class="admin-sidebar" id="adminSidebar">
+      <div style="display:flex;align-items:center;gap:.6rem;padding:.5rem .5rem 1.25rem;">
+        <span class="brand-mark" aria-hidden="true">প</span>
+        <div>
+          <div style="color:#fff;font-weight:700;font-size:var(--fs-sm);">পিংনা হিতৈষী সংঘ</div>
+          <div style="color:rgba(255,255,255,.55);font-size:var(--fs-xs);">অ্যাডমিন প্যানেল</div>
+        </div>
+      </div>
+      <ul class="admin-sidebar-nav">
+        <li><button type="button" data-panel="dashboard" class="active"><i class="fa-solid fa-gauge" aria-hidden="true"></i> ড্যাশবোর্ড</button></li>
+        <li><button type="button" data-panel="projects"><i class="fa-solid fa-folder-open" aria-hidden="true"></i> প্রকল্প</button></li>
+        <li><button type="button" data-panel="news"><i class="fa-solid fa-newspaper" aria-hidden="true"></i> সংবাদ</button></li>
+        <li><button type="button" data-panel="stories"><i class="fa-solid fa-heart" aria-hidden="true"></i> সাফল্যগাথা</button></li>
+        <li><button type="button" data-panel="gallery"><i class="fa-solid fa-images" aria-hidden="true"></i> গ্যালারি</button></li>
+        <li style="margin-top:.75rem;padding-top:.75rem;border-top:1px solid rgba(255,255,255,.12);"></li>
+        <li><button type="button" data-panel="donations"><i class="fa-solid fa-hand-holding-dollar" aria-hidden="true"></i> অনুদান</button></li>
+        <li><button type="button" data-panel="volunteers"><i class="fa-solid fa-hand-holding-heart" aria-hidden="true"></i> ভলান্টিয়ার</button></li>
+        <li><button type="button" data-panel="helpRequests"><i class="fa-solid fa-hands-praying" aria-hidden="true"></i> সহায়তার আবেদন</button></li>
+        <li><button type="button" data-panel="contactMessages"><i class="fa-solid fa-envelope" aria-hidden="true"></i> যোগাযোগ বার্তা</button></li>
+        <li style="margin-top:.75rem;padding-top:.75rem;border-top:1px solid rgba(255,255,255,.12);"></li>
+        <li><a href="../index.html"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> ওয়েবসাইটে ফিরে যান</a></li>
+      </ul>
+    </aside>
+
+    <div>
+      <header class="admin-topbar">
+        <button class="nav-toggle" id="sidebarToggle" aria-label="মেনু খুলুন"><i class="fa-solid fa-bars" aria-hidden="true"></i></button>
+        <div class="flex items-center gap-3">
+          <div style="text-align:right;">
+            <div style="font-weight:600;font-size:var(--fs-sm);" id="adminName">—</div>
+            <div style="font-size:var(--fs-xs);color:var(--color-ink-500);" id="adminEmail">—</div>
+          </div>
+          <button class="btn btn-outline btn-sm" id="logoutBtn"><i class="fa-solid fa-right-from-bracket" aria-hidden="true"></i> লগআউট</button>
+        </div>
+      </header>
+
+      <main class="admin-main">
+        <div class="admin-panel active" data-panel="dashboard" id="panel-dashboard">
+          <div class="admin-panel-head"><h3 style="margin:0;">ড্যাশবোর্ড সারসংক্ষেপ</h3></div>
+          <div class="admin-panel-body">
+            <div class="admin-stats" id="dashboardStats"></div>
+          </div>
+        </div>
+
+        <div class="admin-panel" data-panel="projects" id="panel-projects"></div>
+        <div class="admin-panel" data-panel="news" id="panel-news"></div>
+        <div class="admin-panel" data-panel="stories" id="panel-stories"></div>
+        <div class="admin-panel" data-panel="gallery" id="panel-gallery"></div>
+        <div class="admin-panel" data-panel="donations" id="panel-donations"></div>
+        <div class="admin-panel" data-panel="volunteers" id="panel-volunteers"></div>
+        <div class="admin-panel" data-panel="helpRequests" id="panel-helpRequests"></div>
+        <div class="admin-panel" data-panel="contactMessages" id="panel-contactMessages"></div>
+      </main>
+    </div>
+  </div>
+
+  <div class="toast-region" id="toastRegion" aria-live="polite"></div>
+
+  <script src="../js/config.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/common.js"></script>
+  <script src="../js/admin-auth.js"></script>
+  <script src="../js/admin-dashboard.js"></script>
+</body>
+</html>

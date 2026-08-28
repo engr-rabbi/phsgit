@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  পিংনা হিতৈষী সংঘ — sitemap.xml
+  Replace https://engr-rabbi.github.io/phsgit below with your actual GitHub Pages URL after deployment,
+  e.g. https://yourusername.github.io/pingna-hitaishi-sangha
+  (Admin pages and detail pages with dynamic ?id= query params are
+  intentionally excluded — search engines shouldn't index those.)
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://engr-rabbi.github.io/phsgit/index.html</loc><priority>1.0</priority></url>
+  <url><loc>https://engr-rabbi.github.io/phsgit/about.html</loc><priority>0.8</priority></url>
+  <url><loc>https://engr-rabbi.github.io/phsgit/activities.html</loc><priority>0.8</priority></url>
+  <url><loc>https://engr-rabbi.github.io/phsgit/services.html</loc><priority>0.8</priority></url>
+  <url><loc>https://engr-rabbi.github.io/phsgit/projects.html</loc><priority>0.8</priority></url>
+  <url><loc>https://engr-rabbi.github.io/phsgit/donate.html</loc><priority>0.9</priority></url>
+  <url><loc>https://engr-rabbi.github.io/phsgit/volunteer.html</loc><priority>0.7</priority></url>
+  <url><loc>https://engr-rabbi.github.io/phsgit/help-request.html</loc><priority>0.7</priority></url>
+  <url><loc>https://engr-rabbi.github.io/phsgit/news.html</loc><priority>0.6</priority></url>
+  <url><loc>https://engr-rabbi.github.io/phsgit/success-stories.html</loc><priority>0.6</priority></url>
+  <url><loc>https://engr-rabbi.github.io/phsgit/gallery.html</loc><priority>0.6</priority></url>
+  <url><loc>https://engr-rabbi.github.io/phsgit/contact.html</loc><priority>0.7</priority></url>
+  <url><loc>https://engr-rabbi.github.io/phsgit/privacy-policy.html</loc><priority>0.3</priority></url>
+  <url><loc>https://engr-rabbi.github.io/phsgit/terms.html</loc><priority>0.3</priority></url>
+</urlset>

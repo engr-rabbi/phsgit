@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14532D"/>
+      <stop offset="55%" stop-color="#1B6B45"/>
+      <stop offset="100%" stop-color="#1D5B8F"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <path d="M0 470C160 440 260 500 420 460C580 420 680 490 840 450C960 420 1080 470 1200 440V630H0Z" fill="#ffffff" opacity="0.06"/>
+  <rect x="80" y="90" width="120" height="120" rx="24" fill="#ffffff" opacity="0.14"/>
+  <text x="140" y="178" font-family="'Hind Siliguri','Noto Sans Bengali',sans-serif" font-size="64" font-weight="700" fill="#ffffff" text-anchor="middle">প</text>
+  <text x="80" y="330" font-family="'Hind Siliguri','Noto Sans Bengali',sans-serif" font-size="58" font-weight="700" fill="#ffffff">পিংনা হিতৈষী সংঘ</text>
+  <text x="80" y="380" font-family="'Noto Sans Bengali',sans-serif" font-size="28" fill="#E3A73B">Pingna Hitaishi Sangha</text>
+  <text x="80" y="440" font-family="'Noto Sans Bengali',sans-serif" font-size="26" fill="rgba(255,255,255,0.85)">পিংনা ইউনিয়ন, সরিষাবাড়ী, জামালপুর</text>
+</svg>
