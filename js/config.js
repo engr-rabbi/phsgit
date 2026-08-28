@@ -7,7 +7,7 @@
  * Phase 1 deployment guide (Deploy → New deployment → Web app).
  */
 window.SITE_CONFIG = {
-  WEB_APP_URL: 'https://script.google.com/macros/s/REPLACE_WITH_YOUR_DEPLOYMENT_ID/exec',
+  WEB_APP_URL: 'https://script.google.com/macros/s/AKfycbxNd12sJv7H37H8AGepjmz6aCjkm15YfkFd_-4fmrt9EFw3HdRBusA2kY-_ViziDOB1kw/exec',
 
   ORG_NAME_BN: 'পিংনা হিতৈষী সংঘ',
   ORG_NAME_EN: 'Pingna Hitaishi Sangha',
